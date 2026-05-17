@@ -1,0 +1,32 @@
+rule_name,status,detail,checked_at
+row_count_fact_rental,PASS,"source=16044, warehouse=16044",2026-05-17T04:45:08
+row_count_fact_payment,PASS,"source=16044, warehouse=16044",2026-05-17T04:45:08
+row_count_dim_film,PASS,"source=1000, warehouse=1000",2026-05-17T04:45:08
+row_count_dim_customer,PASS,"source=599, warehouse=599",2026-05-17T04:45:08
+row_count_dim_staff,PASS,"source=0, warehouse=0",2026-05-17T04:45:08
+row_count_dim_store,PASS,"source=2, warehouse=2",2026-05-17T04:45:08
+row_count_dim_actor,PASS,"source=200, warehouse=200",2026-05-17T04:45:08
+row_count_dim_category,PASS,"source=16, warehouse=16",2026-05-17T04:45:08
+row_count_dim_language,PASS,"source=6, warehouse=6",2026-05-17T04:45:08
+missing_fk_fact_rental_customer_key,PASS,0 rows with unknown customer_key,2026-05-17T04:45:08
+missing_fk_fact_rental_film_key,PASS,0 rows with unknown film_key,2026-05-17T04:45:08
+missing_fk_fact_rental_store_key,PASS,0 rows with unknown store_key,2026-05-17T04:45:08
+missing_fk_fact_rental_staff_key,FAIL,16044 rows with unknown staff_key,2026-05-17T04:45:08
+missing_fk_fact_payment_customer_key,PASS,0 rows with unknown customer_key,2026-05-17T04:45:08
+missing_fk_fact_payment_staff_key,FAIL,16044 rows with unknown staff_key,2026-05-17T04:45:08
+duplicate_keys_dim_date,PASS,0 duplicate date_key values,2026-05-17T04:45:08
+duplicate_keys_dim_customer,PASS,0 duplicate customer_key values,2026-05-17T04:45:08
+duplicate_keys_dim_staff,PASS,0 duplicate staff_key values,2026-05-17T04:45:08
+duplicate_keys_dim_store,PASS,0 duplicate store_key values,2026-05-17T04:45:08
+duplicate_keys_dim_film,PASS,0 duplicate film_key values,2026-05-17T04:45:08
+duplicate_keys_dim_actor,PASS,0 duplicate actor_key values,2026-05-17T04:45:08
+duplicate_keys_dim_category,PASS,0 duplicate category_key values,2026-05-17T04:45:08
+duplicate_keys_dim_language,PASS,0 duplicate language_key values,2026-05-17T04:45:08
+duplicate_keys_fact_rental,PASS,0 duplicate rental_key values,2026-05-17T04:45:08
+duplicate_keys_fact_payment,PASS,0 duplicate payment_key values,2026-05-17T04:45:08
+negative_payment_amounts,PASS,0 payments with negative amount,2026-05-17T04:45:08
+invalid_rental_durations,PASS,0 rentals where return_date < rental_date,2026-05-17T04:45:08
+payments_without_rentals,PASS,0 payments with unmatched rental_id,2026-05-17T04:45:08
+rentals_without_inventory,PASS,0 rentals with unresolved inventory/film,2026-05-17T04:45:08
+films_without_categories,PASS,0 films with no category in bridge table,2026-05-17T04:45:08
+films_without_actors,FAIL,3 films with no actor in bridge table,2026-05-17T04:45:08

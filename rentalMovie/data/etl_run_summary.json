@@ -1,0 +1,61 @@
+{
+  "run_timestamp": "2026-05-17T04:45:08",
+  "source_row_counts": {
+    "actor": 200,
+    "address": 1,
+    "category": 16,
+    "city": 600,
+    "country": 109,
+    "customer": 599,
+    "film": 1000,
+    "film_actor": 5462,
+    "film_category": 1000,
+    "film_text": 1000,
+    "inventory": 4581,
+    "language": 6,
+    "payment": 16044,
+    "rental": 16044,
+    "staff": 0,
+    "store": 2
+  },
+  "warehouse_row_counts": {
+    "dim_date": 91,
+    "dim_customer": 599,
+    "dim_staff": 0,
+    "dim_store": 2,
+    "dim_language": 6,
+    "dim_actor": 200,
+    "dim_category": 16,
+    "dim_film": 1000,
+    "bridge_film_actor": 5462,
+    "bridge_film_category": 1000,
+    "fact_rental": 16044,
+    "fact_payment": 16044,
+    "fact_inventory_snapshot": 1521
+  },
+  "quality_checks": {
+    "total": 31,
+    "pass": 28,
+    "fail": 3
+  },
+  "failed_checks": [
+    {
+      "rule_name": "missing_fk_fact_rental_staff_key",
+      "status": "FAIL",
+      "detail": "16044 rows with unknown staff_key",
+      "checked_at": "2026-05-17T04:45:08"
+    },
+    {
+      "rule_name": "missing_fk_fact_payment_staff_key",
+      "status": "FAIL",
+      "detail": "16044 rows with unknown staff_key",
+      "checked_at": "2026-05-17T04:45:08"
+    },
+    {
+      "rule_name": "films_without_actors",
+      "status": "FAIL",
+      "detail": "3 films with no actor in bridge table",
+      "checked_at": "2026-05-17T04:45:08"
+    }
+  ]
+}
